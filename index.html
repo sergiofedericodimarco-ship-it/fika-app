@@ -874,7 +874,7 @@ input:checked+.slider:before{background:white;transform:translateX(19px)}
     <div class="f-row"><div class="f-lbl">Piso / Dpto (opcional)</div><input class="f-in" id="p-piso" placeholder="Ej: 3° B"></div>
     <div class="f-row2">
       <div><div class="f-lbl">Ciudad</div><select class="f-in" id="p-ciudad"><option value="">-- Ciudad --</option><option value="Yerba Buena">Yerba Buena</option><option value="SMT">San Miguel de Tucumán</option></select></div>
-      <div><div class="f-lbl">Encargado</div><select class="f-in" id="p-enc"><option value="Cadete">Cadete</option><option value="Fede">Fede</option><option value="Gi">Gi</option><option value="Vilma">Vilma</option><option value="Otro">Otro</option></select></div>
+      <div><div class="f-lbl">Encargado</div><select class="f-in" id="p-enc"><option value="Cadete">Cadete</option><option value="Retira">Retira</option><option value="Fede">Fede</option><option value="Gi">Gi</option><option value="Vilma">Vilma</option><option value="Otro">Otro</option></select></div>
     </div>
     <div class="f-lbl" style="margin-bottom:8px">Pedido</div>
     <div class="panes-grid" id="panes-form"></div>
@@ -1012,10 +1012,10 @@ var SUPA_KEY='sb_publishable_BMhaLHzbxbmEOiST9Vaw6A_Ufs8PQe7';
 var MI_WA='5493816317716';
 var ALIAS='fika.pan';
 var IG='@pan.artesanal.fika';
-var ENCARGADOS=['Cadete','Fede','Gi','Vilma','Otro'];
+var ENCARGADOS=['Cadete','Retira','Fede','Gi','Vilma','Otro']; // ITERACIÓN 5: "Retira" = la clienta lo busca (no entra en REPARTO, que solo toma Cadete)
 var PRODUCTOS=['lactal','integral','campo','focaccia_cherry','focaccia_cebolla','focaccia_morron','prepizza','merm_frutilla','merm_arandanos','merm_frutos_rojos'];
 var PROD_NOMBRES={lactal:'Lactal',integral:'Integral',campo:'Pan de campo',focaccia_cherry:'Focaccia cherry',focaccia_cebolla:'Focaccia cebolla',focaccia_morron:'Focaccia morrón',prepizza:'Prepizza',merm_frutilla:'Mermelada frutilla',merm_arandanos:'Mermelada arándanos',merm_frutos_rojos:'Mermelada frutos rojos'};
-var PROD_COLORES={lactal:'#6a9fd8',integral:'#5ab88a',campo:'#c9a34f',focaccia_cherry:'#d4607a',focaccia_cebolla:'#c0507a',focaccia_morron:'#e07040',prepizza:'#8b6fbe',merm_frutilla:'#e8507a',merm_arandanos:'#7b4fa6',merm_frutos_rojos:'#c0392b'};
+var PROD_COLORES={lactal:'#6a9fd8',integral:'#5ab88a',campo:'#c9a34f',focaccia_cherry:'#d4607a',focaccia_cebolla:'#c0507a',focaccia_morron:'#e07040',prepizza:'#8b6fbe',merm_frutilla:'#e8507a',merm_arandanos:'#7b4fa6',merm_frutos_rojos:'#c0392b',chips_40:'#d9a066',chips_20:'#e0b884'};
 var DIAS=['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'];
 var DIAS_C=['Dom','Lun','Mar','Mié','Jue','Vie','Sáb'];
 var MESES=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
@@ -1539,7 +1539,7 @@ var HIST_PRELOAD=[
 
 var histFiltroMes=null;
 var chartLineasInst=null,chartBarrasInst=null,chartTortaInst=null,chartMobInst=null;
-var PROD_COLORES_H={lactal:'#6a9fd8',integral:'#5ab88a',campo:'#c9a34f',focaccia_cherry:'#d4607a',focaccia_cebolla:'#c0507a',focaccia_morron:'#e07040',prepizza:'#8b6fbe',merm_frutilla:'#e8507a',merm_arandanos:'#7b4fa6',merm_frutos_rojos:'#c0392b'};
+var PROD_COLORES_H={lactal:'#6a9fd8',integral:'#5ab88a',campo:'#c9a34f',focaccia_cherry:'#d4607a',focaccia_cebolla:'#c0507a',focaccia_morron:'#e07040',prepizza:'#8b6fbe',merm_frutilla:'#e8507a',merm_arandanos:'#7b4fa6',merm_frutos_rojos:'#c0392b',chips_40:'#d9a066',chips_20:'#e0b884'};
 var PROD_LABELS_H={lactal:'Lactal',integral:'Integral',campo:'Campo',focaccia_cherry:'Cherry',focaccia_cebolla:'Cebolla',focaccia_morron:'Morrón',prepizza:'Prepizza',merm_frutilla:'Merm. Frutilla',merm_arandanos:'Merm. Arándanos',merm_frutos_rojos:'Merm. Frutos rojos'};
 
 
@@ -1692,10 +1692,10 @@ var SUPA_KEY='sb_publishable_BMhaLHzbxbmEOiST9Vaw6A_Ufs8PQe7';
 var MI_WA='5493816317716';
 var ALIAS='fika.pan';
 var IG='@pan.artesanal.fika';
-var ENCARGADOS=['Cadete','Fede','Gi','Vilma','Otro'];
+var ENCARGADOS=['Cadete','Retira','Fede','Gi','Vilma','Otro']; // ITERACIÓN 5: "Retira" = la clienta lo busca (no entra en REPARTO, que solo toma Cadete)
 var PRODUCTOS=['lactal','integral','campo','focaccia_cherry','focaccia_cebolla','focaccia_morron','prepizza','merm_frutilla','merm_arandanos','merm_frutos_rojos'];
 var PROD_NOMBRES={lactal:'Lactal',integral:'Integral',campo:'Pan de campo',focaccia_cherry:'Focaccia cherry',focaccia_cebolla:'Focaccia cebolla',focaccia_morron:'Focaccia morrón',prepizza:'Prepizza',merm_frutilla:'Mermelada frutilla',merm_arandanos:'Mermelada arándanos',merm_frutos_rojos:'Mermelada frutos rojos'};
-var PROD_COLORES={lactal:'#6a9fd8',integral:'#5ab88a',campo:'#c9a34f',focaccia_cherry:'#d4607a',focaccia_cebolla:'#c0507a',focaccia_morron:'#e07040',prepizza:'#8b6fbe',merm_frutilla:'#e8507a',merm_arandanos:'#7b4fa6',merm_frutos_rojos:'#c0392b'};
+var PROD_COLORES={lactal:'#6a9fd8',integral:'#5ab88a',campo:'#c9a34f',focaccia_cherry:'#d4607a',focaccia_cebolla:'#c0507a',focaccia_morron:'#e07040',prepizza:'#8b6fbe',merm_frutilla:'#e8507a',merm_arandanos:'#7b4fa6',merm_frutos_rojos:'#c0392b',chips_40:'#d9a066',chips_20:'#e0b884'};
 var DIAS=['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'];
 var DIAS_C=['Dom','Lun','Mar','Mié','Jue','Vie','Sáb'];
 var MESES=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
@@ -6464,20 +6464,63 @@ function renderFiltrosFecha(){
   fechas.forEach(function(f){var activo=filtroPedidosFechas.indexOf(f)>=0;var b=document.createElement('button');b.className='fb'+(activo?' active':'');var d=new Date(f+'T12:00');b.textContent=DIAS_C2[d.getDay()]+' '+d.getDate()+'/'+(d.getMonth()+1);b.onclick=(function(ff){return function(){var idx=filtroPedidosFechas.indexOf(ff);if(idx>=0)filtroPedidosFechas.splice(idx,1);else filtroPedidosFechas.push(ff);renderDeskPedidos();};})(f);el.appendChild(b);});
 }
 
+// ITERACIÓN 5: pancitos Chips. Se venden en packs (Chips 40 y Chips 20) pero se producen
+// por pancito: cada pack de 40 son 40 pancitos de 30 g de masa cruda. La masa es la del Lactal
+// más los extras de abajo; 1 kg de harina de Lactal rinde unos 55 pancitos. Igual que la
+// prepizza (2 unidades = 1 pack), Pedido/Stock/Producir se cuentan en packs y además se
+// muestran los pancitos y la harina que llevan.
+var CHIPS_PACK={chips_40:40,chips_20:20};
+var CHIPS_POR_KG_HARINA=55,CHIPS_GR_MASA=30;
+var CHIPS_EXTRAS_POR_KG=[['Huevos',3,'u'],['Leche en polvo',20,'g'],['Agua',20,'g'],['Manteca',20,'g']];
+// Pancitos por pack de un producto chips (0 si no es chips). Si el producto se creó con otro
+// id, se reconoce por el nombre ("Chips 40 ...").
+function packChips(k){
+  if(CHIPS_PACK[k])return CHIPS_PACK[k];
+  var m=/^chips\s*(\d+)/i.exec(PROD_NOMBRES[k]||'');
+  return m?parseInt(m[1],10):0;
+}
+function fmtKg2(n){return (Math.round(n*100)/100).toLocaleString('es-AR',{minimumFractionDigits:0,maximumFractionDigits:2})+' kg';}
+
 function renderContadorProduccion(tot){
   var cnt=document.getElementById('cnt-produccion');if(!cnt)return;
   var stockData={};stock.forEach(function(s){stockData[s.id]=s.cantidad;});
   var grid=document.createElement('div');grid.className='cnt-grid';
+  var chipsPancitos=0,hayChips=false;
   PRODUCTOS.forEach(function(k){
     var pedido=tot[k]||0,stk=stockData[k]||0,prod=Math.max(0,pedido-stk);
-    var ratioH=(k==='focaccia_cherry'||k==='focaccia_cebolla'||k==='focaccia_morron'||k==='prepizza')?4:2;
-    var harina=Math.ceil(prod/ratioH);
+    var pack=packChips(k);
     var div=document.createElement('div');div.className='cnt-item';
     var tit=document.createElement('div');tit.className='cnt-tit';tit.textContent=PROD_NOMBRES[k];div.appendChild(tit);
     function fila(lbl,val,cls){var f=document.createElement('div');f.className='cnt-row';var l=document.createElement('span');l.className='cnt-lbl';l.textContent=lbl;var v=document.createElement('span');v.className=cls||'';v.textContent=val;f.appendChild(l);f.appendChild(v);div.appendChild(f);}
-    fila('Pedido',''+pedido);fila('Stock',''+stk);fila('Producir',prod===0?'No hace falta':''+prod,prod===0?'cnt-cero':'cnt-prod');fila('Harina',prod>0?harina+' kg':'--');
+    if(pack>0){
+      hayChips=true;
+      var panc=prod*pack;chipsPancitos+=panc;
+      fila('Pedido',''+pedido+(pedido===1?' pack':' packs'));fila('Stock',''+stk);
+      fila('Producir',prod===0?'No hace falta':''+prod+(prod===1?' pack':' packs'),prod===0?'cnt-cero':'cnt-prod');
+      fila('Pancitos',prod>0?''+panc:'--');
+      fila('Harina',prod>0?fmtKg2(panc/CHIPS_POR_KG_HARINA):'--');
+    }else{
+      var ratioH=(k==='focaccia_cherry'||k==='focaccia_cebolla'||k==='focaccia_morron'||k==='prepizza')?4:2;
+      var harina=Math.ceil(prod/ratioH);
+      fila('Pedido',''+pedido);fila('Stock',''+stk);fila('Producir',prod===0?'No hace falta':''+prod,prod===0?'cnt-cero':'cnt-prod');fila('Harina',prod>0?harina+' kg':'--');
+    }
     grid.appendChild(div);
   });
+  // Resumen de la masa de chips: todos los packs juntos, porque se amasa una sola vez.
+  if(hayChips&&chipsPancitos>0){
+    var kgH=chipsPancitos/CHIPS_POR_KG_HARINA;
+    var dv=document.createElement('div');dv.className='cnt-item';dv.setAttribute('data-chips-total','1');
+    var tt=document.createElement('div');tt.className='cnt-tit';tt.textContent='Masa chips (total)';dv.appendChild(tt);
+    function fila2(lbl,val,cls){var f=document.createElement('div');f.className='cnt-row';var l=document.createElement('span');l.className='cnt-lbl';l.textContent=lbl;var v=document.createElement('span');v.className=cls||'';v.textContent=val;f.appendChild(l);f.appendChild(v);dv.appendChild(f);}
+    fila2('Pancitos',''+chipsPancitos,'cnt-prod');
+    fila2('Masa cruda',fmtKg2(chipsPancitos*CHIPS_GR_MASA/1000));
+    fila2('Harina (lactal)',fmtKg2(kgH));
+    CHIPS_EXTRAS_POR_KG.forEach(function(x){
+      var q=x[1]*kgH;
+      fila2(x[0],x[2]==='u'?(Math.ceil(q))+' u':Math.round(q)+' g');
+    });
+    grid.appendChild(dv);
+  }
   cnt.innerHTML='';cnt.appendChild(grid);cnt.style.display='block';
 }
 
@@ -6500,12 +6543,66 @@ function abrirEditarPanesPc(id){
   ov.appendChild(modal);ov.onclick=function(e){if(e.target===ov)ov.remove();};document.body.appendChild(ov);
 }
 
+// ── IMPRESIÓN LIMPIA (ITERACIÓN 5) ───────────────────────────
+// PEDIDOS y REPARTO se imprimen en un documento aparte (un iframe sin el CSS de la app):
+// solo la tabla, fondo blanco y letras negras, sin importar si la app está en modo día o
+// noche. Antes se imprimía la pantalla entera escondiendo cosas con CSS, y se colaban los
+// cuadros de producción y los colores del tema.
+var CSS_IMPRESION_LIMPIA='html,body{background:#fff;color:#000;margin:0;font-family:Arial,Helvetica,sans-serif}'+
+  '*{color:#000!important;background:#fff!important;box-shadow:none!important;text-shadow:none!important}'+
+  'h1{font-size:13pt;margin:0 0 1mm;font-weight:700}.sub{font-size:9pt;margin:0 0 3mm}'+
+  'table{border-collapse:collapse;width:100%}th,td{border:0.6pt solid #000;padding:3px 5px;text-align:left;vertical-align:top}'+
+  'th{font-weight:700;text-transform:uppercase;font-size:0.85em}thead{display:table-header-group}tr{page-break-inside:avoid;break-inside:avoid}'+
+  '.c{text-align:center}.r{text-align:right;white-space:nowrap}.chico{font-size:0.85em}.fuerte{font-weight:700}';
+function imprimirDocumentoLimpio(titulo,construir,opciones){
+  opciones=opciones||{};
+  var viejo=document.getElementById('fika-print-frame');if(viejo)viejo.remove();
+  var fr=document.createElement('iframe');fr.id='fika-print-frame';fr.setAttribute('aria-hidden','true');
+  // fuera de pantalla pero con tamaño real (algunos navegadores no imprimen iframes ocultos)
+  fr.style.cssText='position:fixed;left:-10000px;top:0;width:1100px;height:800px;border:0';
+  document.body.appendChild(fr);
+  var d=fr.contentDocument||fr.contentWindow.document;
+  d.open();d.write('<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><title></title></head><body></body></html>');d.close();
+  d.title=titulo;
+  var st=d.createElement('style');
+  st.textContent=CSS_IMPRESION_LIMPIA+'body{font-size:'+(opciones.fuente||'9pt')+'}@page{size:A4'+(opciones.apaisado?' landscape':'')+';margin:10mm}';
+  d.head.appendChild(st);
+  var h=d.createElement('h1');h.textContent=titulo;d.body.appendChild(h);
+  if(opciones.sub){var sb=d.createElement('div');sb.className='sub';sb.textContent=opciones.sub;d.body.appendChild(sb);}
+  construir(d);
+  // el iframe queda hasta la próxima impresión: en celulares print() no frena el código,
+  // y borrarlo enseguida dejaría la hoja en blanco.
+  setTimeout(function(){try{fr.contentWindow.focus();fr.contentWindow.print();}catch(e){alert('No se pudo abrir la impresión.');}},60);
+  return d;
+}
+function fechaFiltroTexto(fechas){
+  if(!fechas||fechas.length===0)return '';
+  return fechas.slice().sort().map(function(f){var d=new Date(f+'T12:00');return DIAS_C[d.getDay()]+' '+d.getDate()+'/'+(d.getMonth()+1);}).join(', ');
+}
+
+// PEDIDOS: solo la tabla de pedidos (sin los cuadros de Pedido/Stock/Producir/Harina ni botones).
 function imprimirPedidos(){
-  var antes=document.getElementById('desk').style.cssText;
-  // Forzar visibilidad durante impresión mediante clase
-  document.body.classList.add('print-pedidos');
-  window.print();
-  document.body.classList.remove('print-pedidos');
+  var tblPant=document.querySelector('#desk-ped-tabla table');
+  if(!tblPant){alert('Sin pedidos para imprimir. Sincronizá primero.');return;}
+  var sub=(document.getElementById('desk-ped-sub').textContent||'');
+  var ff=fechaFiltroTexto(filtroPedidosFechas);if(ff)sub+=' · '+ff;
+  imprimirDocumentoLimpio('FIKA · Pedidos',function(d){
+    var t=d.importNode(tblPant,true);
+    t.removeAttribute('class');
+    // la última columna es la de Editar / WhatsApp: no va en papel
+    Array.prototype.forEach.call(t.rows,function(r){if(r.cells.length>0)r.deleteCell(r.cells.length-1);});
+    Array.prototype.forEach.call(t.querySelectorAll('button,input,select'),function(el){el.remove();});
+    Array.prototype.forEach.call(t.querySelectorAll('[style]'),function(el){el.removeAttribute('style');});
+    if(t.tFoot)t.tFoot.remove();
+    var filas=t.tBodies[0]?t.tBodies[0].rows:[];
+    Array.prototype.forEach.call(filas,function(r){
+      Array.prototype.forEach.call(r.cells,function(td,i){if(i>=2)td.className='c';});
+      if(r.className==='total-row'){r.className='fuerte';}
+      if(r.cells[0])r.cells[0].classList.add('fuerte');
+    });
+    var ult=t.tHead&&t.tHead.rows[0];if(ult)Array.prototype.forEach.call(ult.cells,function(th,i){if(i>=2)th.className='c';});
+    d.body.appendChild(t);
+  },{sub:sub,apaisado:true,fuente:'8pt'});
 }
 
 // ── REPARTO ───────────────────────────────────────────────────
@@ -6966,10 +7063,41 @@ function exportarHorarios(){
   var txt=JSON.stringify(datos);if(navigator.clipboard)navigator.clipboard.writeText(txt).then(function(){alert('Horarios copiados. Pegá en la app móvil: Importar horarios.');});else{var ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();document.execCommand('copy');document.body.removeChild(ta);alert('Horarios copiados.');}
 }
 
+// REPARTO: solo la tabla de reparto (#, nombre, teléfono, horario, domicilio, importe, bolsas,
+// estado, observación), en el mismo orden y con los mismos filtros que se ven en pantalla.
 function imprimirCadete(){
-  document.body.classList.add('print-cadete');
-  window.print();
-  document.body.classList.remove('print-cadete');
+  renderCadete();
+  var ids=Array.prototype.map.call(document.querySelectorAll('#cadete-tabla tr.cadete-drag'),function(tr){return tr.dataset.id;});
+  if(ids.length===0){alert('Sin pedidos de reparto para imprimir con este filtro.');return;}
+  var todos=pedidosImportados.length>0?pedidosImportados:pedidos;
+  var lista=ids.map(function(id){return todos.find(function(p){return p.id===id;});}).filter(Boolean);
+  var sub=lista.length+(lista.length===1?' pedido':' pedidos');
+  if(filtroCadeteFecha)sub+=' · '+fechaFiltroTexto([filtroCadeteFecha]);
+  if(filtroEncCadete&&filtroEncCadete!=='Todos')sub+=' · Encargado: '+filtroEncCadete;
+  if(filtroCiudadCadete&&filtroCiudadCadete!=='Todos')sub+=' · '+filtroCiudadCadete;
+  imprimirDocumentoLimpio('FIKA · Reparto',function(d){
+    var t=d.createElement('table');
+    var hr=t.createTHead().insertRow();
+    [['#','c'],['Nombre',''],['Teléfono',''],['Horario','c'],['Domicilio',''],['Importe','r'],['Bolsas','c'],['Estado',''],['Observación','']].forEach(function(h){var th=d.createElement('th');th.textContent=h[0];if(h[1])th.className=h[1];hr.appendChild(th);});
+    var tb=t.createTBody();
+    lista.forEach(function(p,i){
+      var tr=tb.insertRow();
+      function cel(txt,cls){var td=tr.insertCell();td.textContent=txt;if(cls)td.className=cls;return td;}
+      cel(p.horarioEntrega?String(i+1):'--','c fuerte');
+      cel(p.nombre||'--','fuerte');
+      cel(p.telefono||'--');
+      cel(p.horarioEntrega||'--','c');
+      var tdD=cel((p.domicilio||'--')+(p.piso?' - '+p.piso:''));
+      if(p.ciudad){var cd=d.createElement('div');cd.className='chico';cd.textContent=p.ciudad;tdD.appendChild(cd);}
+      var tot=calcTotalPedido(p);cel(tot>0?fmtPeso(tot):'--','r');
+      cel(String(p.bolsas>0?p.bolsas:1),'c fuerte');
+      var est=p.cadeteStatus||'pendiente';
+      var tdE=cel(est==='entregado'?'Entregado':est==='no_entregado'?'No entregado':est==='en_camino'?'En camino':'Pendiente');
+      if(est==='no_entregado'&&p.motivoNoEntrega){var mv=d.createElement('div');mv.className='chico';mv.textContent=p.motivoNoEntrega;tdE.appendChild(mv);}
+      cel(p.notas||'');
+    });
+    d.body.appendChild(t);
+  },{sub:sub,apaisado:true,fuente:'10pt'});
 }
 
 function abrirEditarDomicilio(id){
@@ -7282,7 +7410,7 @@ var HIST_PRELOAD=[
 
 var histFiltroMes=null;
 var chartLineasInst=null,chartBarrasInst=null,chartTortaInst=null,chartMobInst=null;
-var PROD_COLORES_H={lactal:'#6a9fd8',integral:'#5ab88a',campo:'#c9a34f',focaccia_cherry:'#d4607a',focaccia_cebolla:'#c0507a',focaccia_morron:'#e07040',prepizza:'#8b6fbe',merm_frutilla:'#e8507a',merm_arandanos:'#7b4fa6',merm_frutos_rojos:'#c0392b'};
+var PROD_COLORES_H={lactal:'#6a9fd8',integral:'#5ab88a',campo:'#c9a34f',focaccia_cherry:'#d4607a',focaccia_cebolla:'#c0507a',focaccia_morron:'#e07040',prepizza:'#8b6fbe',merm_frutilla:'#e8507a',merm_arandanos:'#7b4fa6',merm_frutos_rojos:'#c0392b',chips_40:'#d9a066',chips_20:'#e0b884'};
 var PROD_LABELS_H={lactal:'Lactal',integral:'Integral',campo:'Campo',focaccia_cherry:'Cherry',focaccia_cebolla:'Cebolla',focaccia_morron:'Morrón',prepizza:'Prepizza',merm_frutilla:'Merm. Frutilla',merm_arandanos:'Merm. Arándanos',merm_frutos_rojos:'Merm. Frutos rojos'};
 
 // Semanas del Historial: se calculan desde los pedidos (abiertos y cerrados) y, para lo que ya no está en la base, desde Cobros.
