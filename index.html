@@ -86,7 +86,7 @@ body.drawer-open #mob-drawer-overlay{display:block}
 #desk-tabs.collapsed .dtab span.dtab-label{display:none}
 #desk-sidebar-top{display:flex;align-items:center;justify-content:space-between;padding:0 4px 12px;flex-shrink:0}
 #desk-tabs.collapsed #desk-sidebar-top{justify-content:center}
-#desk-tabs.collapsed #desk-sidebar-top .logo-fika,#desk-tabs.collapsed #desk-sidebar-top .desk-sub{display:none}
+#desk-tabs.collapsed #desk-sidebar-top .desk-logo,#desk-tabs.collapsed #desk-sidebar-top .desk-sub{display:none}
 #desk-sidebar-toggle{width:26px;height:26px;border-radius:6px;background:var(--bg3);border:0.5px solid var(--border2);color:var(--accent);font-size:12px;cursor:pointer;flex-shrink:0}
 #desk-main{flex:1;display:flex;flex-direction:column;overflow:hidden;min-width:0}
 #desk-header{padding:12px 28px;border-bottom:0.5px solid var(--border);display:flex;align-items:center;justify-content:flex-end;flex-shrink:0}
@@ -282,7 +282,7 @@ input:checked+.slider:before{background:white;transform:translateX(19px)}
 /* ITERACIÓN 6 */
 .btn-p:disabled,.btn-ol:disabled,.btn-s:disabled{opacity:0.35;filter:grayscale(1);cursor:not-allowed}
 .logo-fika{background:#0f2849 url(data:image/png;base64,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) center/82% no-repeat;border-radius:10px;border:0.5px solid var(--border2);aspect-ratio:298/244}
-.logo-login{width:190px;border-radius:20px;box-shadow:0 10px 30px rgba(0,0,0,0.3)}.logo-mob{width:56px}.logo-desk{width:112px;margin-bottom:6px}
+.fin-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.fin-tabs .fb{padding:9px 15px;font-size:12px}.en-finanzas{display:none!important}
 .ico-menu{width:17px;height:17px;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .dtab,.mnav{display:flex;align-items:center;gap:10px}#desk-tabs.collapsed .dtab{justify-content:center}
 .btn-grande{min-height:58px;font-size:17px;margin-bottom:10px}.btn-medio{margin:0;min-height:46px;justify-content:center}
@@ -300,7 +300,8 @@ input:checked+.slider:before{background:white;transform:translateX(19px)}
 
 <!-- LOGIN -->
 <div id="login-screen">
-  <div class="logo-fika logo-login" role="img" aria-label="FIKA Artesanal"></div>
+  <div class="login-logo">FIKA</div>
+  <div class="login-sub">Artesanal</div>
   <div class="login-line"></div>
   <div class="login-box">
     <div class="login-lbl">Contraseña</div>
@@ -325,7 +326,7 @@ input:checked+.slider:before{background:white;transform:translateX(19px)}
 <div id="app">
   <div id="mob-header">
     <button id="mob-drawer-btn" onclick="toggleDrawerMob(true)" aria-label="Abrir menú">&#9776;</button>
-    <div><div class="logo-fika logo-mob" role="img" aria-label="FIKA Artesanal"></div></div>
+    <div><div class="mob-logo">FIK<span>A</span></div></div>
     <div id="alert-pago" style="font-size:11px;color:var(--danger);display:none"></div>
   </div>
   <div id="mob-search" style="position:relative"><span class="si">&#128269;</span><input type="search" placeholder="Buscar cliente..." oninput="buscarCliente(this.value);document.getElementById('mob-search-clear').style.display=this.value?'flex':'none';" id="mob-search-inp"><button id="mob-search-clear" onclick="document.getElementById('mob-search-inp').value='';buscarCliente('');this.style.display='none';" style="display:none;position:absolute;right:8px;top:50%;transform:translateY(-50%);background:none;border:none;color:var(--text3);font-size:16px;cursor:pointer;padding:0;line-height:1">&#215;</button></div>
@@ -333,12 +334,13 @@ input:checked+.slider:before{background:white;transform:translateX(19px)}
        drawer que se abre con el botón hamburguesa y se cierra solo, sin ocupar pantalla cuando no se usa. -->
   <div id="mob-drawer-overlay" onclick="toggleDrawerMob(false)"></div>
   <div id="mob-nav">
-    <div id="mob-drawer-hdr"><div class="logo-fika logo-mob" role="img" aria-label="FIKA Artesanal"></div><button id="mob-drawer-close" onclick="toggleDrawerMob(false)" aria-label="Cerrar menú">&#215;</button></div>
+    <div id="mob-drawer-hdr"><div class="mob-logo">FIK<span>A</span></div><button id="mob-drawer-close" onclick="toggleDrawerMob(false)" aria-label="Cerrar menú">&#215;</button></div>
     <!-- ITERACIÓN 2 / Fase 5: orden exacto pedido — Pedidos, Cobros, Reparto, Hoja de ruta,
          Clientes, Stock, Historial, Precios, Compras. "Semana" no estaba en la lista pedida;
          se conserva (no se retira nada sin que lo pidan) al final, después de los 9. -->
     <button class="mnav active" onclick="showMob('inicio')" id="mn-inicio">Inicio</button>
     <button class="mnav" onclick="showMob('pedidos')" id="mn-pedidos">Pedidos</button>
+    <button class="mnav" onclick="showMob('caja')" id="mn-caja"><span class="mnav-txt">Finanzas</span></button>
     <button class="mnav" onclick="showMob('cobros')" id="mn-cobros">Cobros <span id="cobros-badge" style="display:none;background:var(--danger);color:white;border-radius:50%;width:14px;height:14px;font-size:9px;display:inline-flex;align-items:center;justify-content:center;margin-left:2px"></span></button>
     <button class="mnav" onclick="showMob('cadete-mob')" id="mn-cadete-mob">Reparto</button>
     <button class="mnav" onclick="showMob('hoja-ruta-mob')" id="mn-hoja-ruta-mob">Hoja ruta</button>
@@ -349,7 +351,6 @@ input:checked+.slider:before{background:white;transform:translateX(19px)}
     <button class="mnav" onclick="showMob('precios-mob')" id="mn-precios-mob">Precios</button>
     <button class="mnav" onclick="showMob('costos')" id="mn-costos">Costos</button>
     <button class="mnav" onclick="showMob('compras')" id="mn-compras">Compras</button>
-    <button class="mnav" onclick="showMob('caja')" id="mn-caja"><span class="mnav-txt">Finanzas</span></button>
     <button class="mnav" onclick="showMob('semana')" id="mn-semana">Semana</button>
   </div>
   <div id="mob-screens">
@@ -504,12 +505,13 @@ input:checked+.slider:before{background:white;transform:translateX(19px)}
 <div id="desk">
   <nav id="desk-tabs">
     <div id="desk-sidebar-top">
-      <div><div class="logo-fika logo-desk" role="img" aria-label="FIKA Artesanal"></div><div class="desk-sub">Gestión pan artesanal</div></div>
+      <div><div class="desk-logo">FIK<span>A</span></div><div class="desk-sub">Gestión pan artesanal</div></div>
       <button id="desk-sidebar-toggle" onclick="toggleSidebarDesk()" title="Contraer/expandir menú">&#9776;</button>
     </div>
     <!-- ITERACIÓN 2 / Fase 5: orden exacto pedido -->
     <button class="dtab active" onclick="showDesk('d-inicio')" id="dt-d-inicio"><span class="dtab-label">Inicio</span></button>
     <button class="dtab" onclick="showDesk('d-pedidos')" id="dt-d-pedidos"><span class="dtab-label">Pedidos</span></button>
+    <button class="dtab" onclick="showDesk('d-caja')" id="dt-d-caja"><span class="dtab-label">Finanzas</span></button>
     <button class="dtab" onclick="showDesk('d-cobros')" id="dt-d-cobros"><span class="dtab-label">Cobros</span></button>
     <button class="dtab" onclick="showDesk('d-cadete')" id="dt-d-cadete"><span class="dtab-label">Reparto</span></button>
     <button class="dtab" onclick="showDesk('d-hoja-ruta')" id="dt-d-hoja-ruta"><span class="dtab-label">Hoja de ruta</span></button>
@@ -520,7 +522,6 @@ input:checked+.slider:before{background:white;transform:translateX(19px)}
     <button class="dtab" onclick="showDesk('d-precios')" id="dt-d-precios"><span class="dtab-label">Precios</span></button>
     <button class="dtab" onclick="showDesk('d-costos')" id="dt-d-costos"><span class="dtab-label">Costos</span></button>
     <button class="dtab" onclick="showDesk('d-compras')" id="dt-d-compras"><span class="dtab-label">Compras</span></button>
-    <button class="dtab" onclick="showDesk('d-caja')" id="dt-d-caja"><span class="dtab-label">Finanzas</span></button>
   </nav>
   <div id="desk-main">
   <div id="desk-header">
@@ -5044,8 +5045,7 @@ function renderCaja(){
 }
 function pintarCaja(){
   document.querySelectorAll('.caja-root').forEach(function(root){
-    root.innerHTML='';
-    pintarTabsFinanzas(root);
+    root.innerHTML='';pintarTabsFinanzas();
     if(FIN_TAB==='sueldo'){pintarFinanzas(root);return;}
     if(CAJA.error){root.appendChild(elDash('div','inicio-nd','No se pudo leer la caja. ¿Corriste MIGRACION_ETAPA5_CAJA.sql en Supabase?'));return;}
     if(!CAJA.cargado){root.appendChild(elDash('div','inicio-nd','Cargando…'));return;}
@@ -5437,10 +5437,10 @@ window.addEventListener('focus',revisarCambioDeDia);
 setInterval(revisarCambioDeDia,60000);
 
 // ── NAVEGACION ────────────────────────────────────────────────
-function showMob(id){document.querySelectorAll('.mscreen').forEach(function(s){s.classList.remove('active');});document.querySelectorAll('.mnav').forEach(function(b){b.classList.remove('active');});document.getElementById('ms-'+id).classList.add('active');document.getElementById('mn-'+id).classList.add('active');if(id==='inicio')renderInicio();if(id==='insumos')renderInsumos();if(id==='costos')renderCostos();if(id==='pedidos')renderPedidos();if(id==='semana')renderSemana();if(id==='clientes')renderClientesMob();if(id==='cadete-mob'){refrescarEstadosEntrega().then(renderCadeteMob);renderCadeteMob();}if(id==='historial-mob')renderHistorialMob();if(id==='cobros')renderCobros();if(id==='stock'){renderSalidas();renderStock();renderCongelados();pintarTabsSeg('stock');aplicarTabSeg('stock');if(SEG_TAB.stock==='insumos')renderStockInsumos();}if(id==='compras'){renderCompras();pintarTabsSeg('compras');aplicarTabSeg('compras');if(SEG_TAB.compras==='nuevo')renderComprasNuevo();}if(id==='hoja-ruta-mob')renderHojaRuta();if(id==='caja')renderCaja();toggleDrawerMob(false);}
+function showMob(id){document.querySelectorAll('.mscreen').forEach(function(s){s.classList.remove('active');});document.querySelectorAll('.mnav').forEach(function(b){b.classList.remove('active');});document.getElementById('ms-'+id).classList.add('active');document.getElementById('mn-'+id).classList.add('active');if(id==='inicio')renderInicio();if(id==='insumos')renderInsumos();if(id==='costos')renderCostos();if(id==='pedidos')renderPedidos();if(id==='semana')renderSemana();if(id==='clientes')renderClientesMob();if(id==='cadete-mob'){refrescarEstadosEntrega().then(renderCadeteMob);renderCadeteMob();}if(id==='historial-mob')renderHistorialMob();if(id==='cobros')renderCobros();if(id==='stock'){renderSalidas();renderStock();renderCongelados();pintarTabsSeg('stock');aplicarTabSeg('stock');if(SEG_TAB.stock==='insumos')renderStockInsumos();}if(id==='compras'){renderCompras();pintarTabsSeg('compras');aplicarTabSeg('compras');if(SEG_TAB.compras==='nuevo')renderComprasNuevo();}if(id==='hoja-ruta-mob')renderHojaRuta();if(id==='caja')renderCaja();marcarFinanzas(id);toggleDrawerMob(false);}
 // FASE 9.2: abre/cierra el drawer lateral móvil. Elegir una sección (showMob) lo cierra solo.
 function toggleDrawerMob(abrir){document.body.classList.toggle('drawer-open',!!abrir);}
-function showDesk(id){document.querySelectorAll('.dscreen').forEach(function(s){s.classList.remove('active');});document.querySelectorAll('.dtab').forEach(function(t){t.classList.remove('active');});document.getElementById(id).classList.add('active');document.getElementById('dt-'+id).classList.add('active');if(id==='d-inicio')renderInicio();if(id==='d-insumos')renderInsumos();if(id==='d-costos')renderCostos();if(id==='d-pedidos')renderDeskPedidos();if(id==='d-cadete'){loadApiKey();asegurarFechaReparto();poblarFechasReparto();renderRepClientes();refrescarEstadosEntrega().then(renderCadete);renderCadete();}if(id==='d-stock'){renderSalidas();renderDeskStock();renderCongeladosDesk();pintarTabsSeg('stock');aplicarTabSeg('stock');if(SEG_TAB.stock==='insumos')renderStockInsumos();}if(id==='d-clientes')renderClientesDesk();if(id==='d-caja')renderCaja();if(id==='d-cobros')renderCobrosDesk();if(id==='d-precios')renderPrecios();if(id==='d-historial')renderHistorial();if(id==='d-compras'){renderComprasDesk();renderComprasRealizadasDesk();pintarTabsSeg('compras');aplicarTabSeg('compras');if(SEG_TAB.compras==='nuevo')renderComprasNuevo();}if(id==='d-hoja-ruta'){renderHojaRuta();}}
+function showDesk(id){document.querySelectorAll('.dscreen').forEach(function(s){s.classList.remove('active');});document.querySelectorAll('.dtab').forEach(function(t){t.classList.remove('active');});document.getElementById(id).classList.add('active');document.getElementById('dt-'+id).classList.add('active');if(id==='d-inicio')renderInicio();if(id==='d-insumos')renderInsumos();if(id==='d-costos')renderCostos();if(id==='d-pedidos')renderDeskPedidos();if(id==='d-cadete'){loadApiKey();asegurarFechaReparto();poblarFechasReparto();renderRepClientes();refrescarEstadosEntrega().then(renderCadete);renderCadete();}if(id==='d-stock'){renderSalidas();renderDeskStock();renderCongeladosDesk();pintarTabsSeg('stock');aplicarTabSeg('stock');if(SEG_TAB.stock==='insumos')renderStockInsumos();}if(id==='d-clientes')renderClientesDesk();if(id==='d-caja')renderCaja();if(id==='d-cobros')renderCobrosDesk();if(id==='d-precios')renderPrecios();if(id==='d-historial')renderHistorial();if(id==='d-compras'){renderComprasDesk();renderComprasRealizadasDesk();pintarTabsSeg('compras');aplicarTabSeg('compras');if(SEG_TAB.compras==='nuevo')renderComprasNuevo();}if(id==='d-hoja-ruta'){renderHojaRuta();}marcarFinanzas(id);}
 function abrirFab(){var s=document.querySelector('.mscreen.active').id.replace('ms-','');if(['inicio','pedidos','semana','clientes'].includes(s))abrirModalPedido(null);if(s==='compras')abrirModal('modal-compra');}
 
 // ── LOGIN ─────────────────────────────────────────────────────
@@ -8072,6 +8072,7 @@ function actualizarBadgeCobros(){
   var n=cobros.filter(function(c){return !c.pagado;}).length;
   var b=document.getElementById('cobros-badge');
   if(b){b.textContent=n>0?n:'';b.style.display=n>0?'inline-flex':'none';}
+  pintarTabsFinanzas();
 }
 
 initLayout();
@@ -9219,11 +9220,34 @@ function abrirEmpezarDeCero(){
     },cerrar);
   });
 }
-function pintarTabsFinanzas(root){
-  var b=elDash('div','inicio-bar');
-  [['sueldo','Resultado y sueldo'],['caja','Caja y gastos']].forEach(function(t){var x=elDash('button','fb'+(FIN_TAB===t[0]?' active':''),t[1]);x.setAttribute('data-fin-tab',t[0]);x.onclick=function(){FIN_TAB=t[0];pintarCaja();};b.appendChild(x);});
-  root.appendChild(b);
+// FINANZAS agrupa las pantallas del área: en el menú queda un solo botón y arriba de cada pantalla van las pestañas.
+// [pestaña, texto, pantalla de escritorio, pantalla móvil]
+var FIN_PESTANAS=[['sueldo','Mi sueldo','caja','caja'],['cobros','Cobros','cobros','cobros'],['compras','Compras','compras','compras'],['costos','Costos','costos','costos'],['precios','Precios','precios','precios-mob'],['caja','Caja y gastos','caja','caja']];
+function finPestanaDe(id){
+  id=String(id).replace(/^d-/,'');var x=FIN_PESTANAS.find(function(t){return t[2]===id||t[3]===id;});
+  return !x?null:x[2]==='caja'?FIN_TAB:x[0];
 }
+function pintarTabsFinanzas(){
+  var ds=document.querySelector('.dscreen.active'),ms=document.querySelector('.mscreen.active');
+  var n=cobros.filter(function(c){return !c.pagado;}).length;
+  document.querySelectorAll('.fin-tabs').forEach(function(b){
+    var mob=b.getAttribute('data-mob')==='1',act=mob?ms:ds,cual=act?finPestanaDe(act.id.replace(/^ms-/,'')):null;b.innerHTML='';
+    FIN_PESTANAS.forEach(function(t){
+      var x=elDash('button','fb'+(cual===t[0]?' active':''),t[1]+(t[0]==='cobros'&&n?' ('+n+')':''));x.setAttribute('data-fin-tab',t[0]);
+      x.onclick=function(){if(t[2]==='caja')FIN_TAB=t[0];if(mob)showMob(t[3]);else showDesk('d-'+t[2]);};b.appendChild(x);
+    });
+  });
+}
+function marcarFinanzas(id){
+  if(finPestanaDe(id))['dt-d-caja','mn-caja'].forEach(function(x){document.getElementById(x).classList.add('active');});
+  pintarTabsFinanzas();
+}
+(function(){
+  FIN_PESTANAS.slice(0,5).forEach(function(t){
+    [['d-'+t[2],'0'],['ms-'+t[3],'1']].forEach(function(z){var s=document.getElementById(z[0]),b=document.createElement('div');b.className='fin-tabs';b.setAttribute('data-mob',z[1]);s.insertBefore(b,s.firstChild);});
+    if(t[2]!=='caja')['dt-d-'+t[2],'mn-'+t[3]].forEach(function(x){document.getElementById(x).classList.add('en-finanzas');});
+  });
+})();
 function pintarFinanzas(root){
   if(FIN.error||CAJA.error){root.appendChild(elDash('div','inicio-nd','No se pudieron leer los datos. Revisá la conexión.'));return;}
   if(!FIN.cargado||!CAJA.cargado){root.appendChild(elDash('div','inicio-nd','Cargando…'));return;}
