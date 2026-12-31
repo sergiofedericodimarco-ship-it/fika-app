@@ -7,9 +7,9 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="FIKA">
 <meta name="theme-color" content="#1a2744">
-<link rel="manifest" href="manifest.json">
-<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="manifest" href="/fika.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="/logo-fika-180.png">
+<link rel="icon" type="image/png" href="/logo-fika-192.png">
 <title>FIKA</title>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Raleway:wght@300;400;500;700&family=Jost:wght@300;400;500&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
@@ -1783,7 +1783,7 @@ function pad(n){return String(n).padStart(2,'0');}
 function fromMin(m){return pad(Math.floor(m/60)%24)+':'+pad(m%60);}
 function toMin(t){var p=t.split(':').map(Number);return p[0]*60+p[1];}
 function ceil(n,d){return d===0?0:Math.ceil(n/d);}
-function getPanesStr(panes,sep,completo){var it=[];if(panes){PRODUCTOS.forEach(function(k){if(panes[k])it.push(panes[k]+(completo?' '+PROD_NOMBRES[k].toLowerCase():' '+nomCorto(k)));});} return it.join(sep||' · ');}
+function getPanesStr(panes,sep,completo){var it=[];if(panes){PRODUCTOS.forEach(function(k){if(panes[k])it.push(panes[k]+(completo?' '+PROD_NOMBRES[k].toLowerCase():(/^\d/.test(nomCorto(k))?' × ':' ')+nomCorto(k)));});} return it.join(sep||' · ');}
 function calcTotalCobro(c){var p=buscarPedidoCobro(c.pedidoId);if(p)return calcTotalPedido(p);return calcTotal(c.panes);}
 // Estado real de un cobro para las pantallas de COBROS: usa el pedido vinculado y el
 // ledger de movimientos (Fase 5) cuando existe, para distinguir pagado/parcial/pendiente
@@ -6049,7 +6049,7 @@ function renderSemana(){
   var semProd=document.getElementById('sem-prod');
   if(pedSem.length>0){var totP={};PRODUCTOS.forEach(function(k){totP[k]=0;});pedSem.forEach(function(p){PRODUCTOS.forEach(function(k){totP[k]+=(p.panes&&p.panes[k])||0;});});var partes=[];PRODUCTOS.forEach(function(k){if(totP[k]>0)partes.push(nomCorto(k)+': '+totP[k]);});semProd.textContent=partes.join(' · ');semProd.style.display='block';}else semProd.style.display='none';
   var diasEl=document.getElementById('sem-dias');diasEl.innerHTML='';
-  for(var i=0;i<6;i++){var dia=new Date(lunes);dia.setDate(lunes.getDate()+i);var dStr=dia.toISOString().slice(0,10);var dpeds=pedSem.filter(function(p){return p.fecha===dStr;});var row=document.createElement('div');row.style.cssText='padding:8px 0;border-bottom:0.5px solid var(--border)';if(i===5)row.style.borderBottom='none';var dn=document.createElement('div');dn.style.cssText='font-size:10px;color:var(--text3);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:4px';dn.textContent=DIAS[dia.getDay()]+' '+dia.getDate();row.appendChild(dn);if(dpeds.length===0){var de=document.createElement('div');de.style.cssText='font-size:12px;color:var(--text3)';de.textContent='Sin pedidos';row.appendChild(de);}else{dpeds.forEach(function(pp){var pn=pp.panes||{};var it=[];PRODUCTOS.forEach(function(k){if(pn[k])it.push(pn[k]+' '+nomCorto(k));});var dp=document.createElement('div');dp.style.cssText='font-size:12px;color:var(--text);padding:2px 0';dp.textContent=pp.nombre+' — '+it.join(', ')+(pp.pago?' ✓':'');row.appendChild(dp);});}diasEl.appendChild(row);}
+  for(var i=0;i<6;i++){var dia=new Date(lunes);dia.setDate(lunes.getDate()+i);var dStr=dia.toISOString().slice(0,10);var dpeds=pedSem.filter(function(p){return p.fecha===dStr;});var row=document.createElement('div');row.style.cssText='padding:8px 0;border-bottom:0.5px solid var(--border)';if(i===5)row.style.borderBottom='none';var dn=document.createElement('div');dn.style.cssText='font-size:10px;color:var(--text3);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:4px';dn.textContent=DIAS[dia.getDay()]+' '+dia.getDate();row.appendChild(dn);if(dpeds.length===0){var de=document.createElement('div');de.style.cssText='font-size:12px;color:var(--text3)';de.textContent='Sin pedidos';row.appendChild(de);}else{dpeds.forEach(function(pp){var pn=pp.panes||{};var it=[];PRODUCTOS.forEach(function(k){if(pn[k])it.push(pn[k]+(/^\d/.test(nomCorto(k))?' × ':' ')+nomCorto(k));});var dp=document.createElement('div');dp.style.cssText='font-size:12px;color:var(--text);padding:2px 0';dp.textContent=pp.nombre+' — '+it.join(', ')+(pp.pago?' ✓':'');row.appendChild(dp);});}diasEl.appendChild(row);}
 }
 
 // ── CLIENTES MÓVIL ────────────────────────────────────────────
